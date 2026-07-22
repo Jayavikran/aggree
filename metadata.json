@@ -1,0 +1,7 @@
+{
+  "name": "Priya Cars - Professional Car Sale Agreement Builder",
+  "description": "A sophisticated tool by Priya Cars to generate legally sound car sale agreements with document management, image previews, and AI-powered legal drafting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
